@@ -1,0 +1,25 @@
+2026-12-23 18:01:04,065 | INFO | NumExpr defaulting to 12 threads.
+2026-12-23 18:01:20,034 | INFO | Reading C:\Users\DELL\Documents\Capstone\1.1\customer_records.csv
+2026-12-23 18:01:20,104 | WARNING | Line 7 rejected: age '25.5' is not a number
+2026-12-23 18:01:20,107 | WARNING | Line 8 rejected: email 'neha agarwal@example.com' is not valid
+2026-12-23 18:01:20,109 | WARNING | Line 9 rejected: signup_date '2023-02-30' is not a valid YYYY-MM-DD date
+2026-12-23 18:01:20,112 | WARNING | Line 10 rejected: signup_date '15/03/2024' is not a valid YYYY-MM-DD date
+2026-12-23 18:01:20,114 | WARNING | Line 11 rejected: name is empty
+2026-12-23 18:01:20,117 | WARNING | Line 12 rejected: customer_id must be a positive number
+2026-12-23 18:01:20,120 | WARNING | Line 13 rejected: email 'kavya.reddy@@example.com' is not valid
+2026-12-23 18:01:20,123 | WARNING | Line 14 rejected: age -3 is outside 0-120
+2026-12-23 18:01:20,128 | WARNING | Line 15 rejected: age '' is not a number
+2026-12-23 18:01:20,131 | WARNING | Line 16 rejected: duplicate customer_id 105
+2026-12-23 18:01:20,134 | WARNING | Line 20 rejected: email 'zoya.khan@example' is not valid
+2026-12-23 18:01:20,136 | WARNING | Line 21 rejected: age 'thirty' is not a number
+2026-12-23 18:01:20,140 | WARNING | Line 23 rejected: age 121 is outside 0-120
+2026-12-23 18:01:20,142 | WARNING | Line 24 rejected: customer_id 'abc' is not a number
+2026-12-23 18:01:20,144 | WARNING | Line 26 rejected: email '' is not valid
+2026-12-23 18:01:20,146 | WARNING | Line 28 rejected: signup_date '2024/10/12' is not a valid YYYY-MM-DD date
+2026-12-23 18:01:20,149 | WARNING | Line 30 rejected: signup_date '' is not a valid YYYY-MM-DD date
+2026-12-23 18:01:20,153 | WARNING | Line 31 rejected: customer_id must be a positive number
+2026-12-23 18:01:20,178 | INFO | Done: 13 valid rows saved to C:\Users\DELL\Documents\Capstone\1.1\clean_customer_records.json, 18 rows rejected (see cleaning.log)
+2026-12-23 18:22:19,502 | ERROR | No such comm target registered: jupyter.widget.control
+2026-12-23 18:22:19,520 | WARNING | No such comm: 784c434d-3947-4414-b99f-d16fa6407535
+2026-12-23 18:52:08,934 | ERROR | No such comm target registered: jupyter.widget.control
+2026-12-23 18:52:08,947 | WARNING | No such comm: 5f884a1c-7784-451e-9b58-758d7d432537
