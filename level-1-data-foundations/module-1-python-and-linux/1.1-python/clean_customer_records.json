@@ -1,0 +1,93 @@
+[
+  {
+    "customer_id": 101,
+    "name": "Ananya Krishnan",
+    "email": "ananya.krishnan@example.com",
+    "age": 26,
+    "signup_date": "2024-01-08"
+  },
+  {
+    "customer_id": 102,
+    "name": "Mohammed Irfan",
+    "email": "m.irfan@example.org",
+    "age": 39,
+    "signup_date": "2023-06-21"
+  },
+  {
+    "customer_id": 103,
+    "name": "Lakshmi Venkatesh",
+    "email": "lakshmi.v@example.net",
+    "age": 52,
+    "signup_date": "2022-10-14"
+  },
+  {
+    "customer_id": 104,
+    "name": "Fernandes, Joel",
+    "email": "joel.fernandes@example.com",
+    "age": 31,
+    "signup_date": "2024-02-29"
+  },
+  {
+    "customer_id": 105,
+    "name": "Harpreet Kaur",
+    "email": "harpreet.kaur@example.com",
+    "age": 24,
+    "signup_date": "2024-04-17"
+  },
+  {
+    "customer_id": 115,
+    "name": "Sofia D'Souza",
+    "email": "sofia.dsouza@example.com",
+    "age": 37,
+    "signup_date": "2022-05-05"
+  },
+  {
+    "customer_id": 116,
+    "name": "Aarav Bhatt",
+    "email": "aarav.bhatt@example.com",
+    "age": 19,
+    "signup_date": "2024-08-30"
+  },
+  {
+    "customer_id": 117,
+    "name": "Meenakshi Sundaram",
+    "email": "meenakshi.s@example.co",
+    "age": 61,
+    "signup_date": "2021-09-15"
+  },
+  {
+    "customer_id": 120,
+    "name": "Ishita Banerjee",
+    "email": "ishita.banerjee@example.com",
+    "age": 120,
+    "signup_date": "2020-01-01"
+  },
+  {
+    "customer_id": 7,
+    "name": "Karthik Raman",
+    "email": "karthik.raman@example.com",
+    "age": 30,
+    "signup_date": "2023-07-07"
+  },
+  {
+    "customer_id": 123,
+    "name": "Nikhil Pandey",
+    "email": "nikhil.pandey@example.com",
+    "age": 0,
+    "signup_date": "2024-10-10"
+  },
+  {
+    "customer_id": 125,
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.com",
+    "age": 44,
+    "signup_date": "2023-05-20"
+  },
+  {
+    "customer_id": 127,
+    "name": "Éloïse Martin",
+    "email": "eloise.martin@example.fr",
+    "age": 32,
+    "signup_date": "2023-12-24"
+  }
+]
