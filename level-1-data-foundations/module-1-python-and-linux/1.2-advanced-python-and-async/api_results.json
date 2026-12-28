@@ -1,0 +1,2098 @@
+{
+  "summary": {
+    "api_sources": {
+      "jsonplaceholder": "https://jsonplaceholder.typicode.com/posts/{id}",
+      "dummyjson": "https://dummyjson.com/products/{id}?select=id,title,category,price",
+      "rickandmorty": "https://rickandmortyapi.com/api/character/{id}"
+    },
+    "source_counts": {
+      "jsonplaceholder": 17,
+      "dummyjson": 17,
+      "rickandmorty": 16
+    },
+    "total_apis": 50,
+    "sequential_time_s": 32.6651,
+    "async_time_s": 2.1817,
+    "threadpool_time_s": 3.7876,
+    "async_speedup": 14.97,
+    "threadpool_speedup": 8.62,
+    "failed_records": 0,
+    "failed_by_runner": {
+      "sequential": 0,
+      "async": 0,
+      "threadpool": 0
+    },
+    "async_by_source": {
+      "jsonplaceholder": {
+        "calls": 17,
+        "failed": 0,
+        "avg_latency_ms": 657.53
+      },
+      "dummyjson": {
+        "calls": 17,
+        "failed": 0,
+        "avg_latency_ms": 840.7
+      },
+      "rickandmorty": {
+        "calls": 16,
+        "failed": 0,
+        "avg_latency_ms": 731.52
+      }
+    }
+  },
+  "async_results": [
+    {
+      "api_id": 1,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"
+      },
+      "latency_ms": 648.25
+    },
+    {
+      "api_id": 2,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/1?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "category": "beauty",
+        "price": 9.99
+      },
+      "latency_ms": 738.81
+    },
+    {
+      "api_id": 3,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "name": "Rick Sanchez",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 1246.71
+    },
+    {
+      "api_id": 4,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "user_id": 1,
+        "title": "qui est esse"
+      },
+      "latency_ms": 91.38
+    },
+    {
+      "api_id": 5,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/2?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "category": "beauty",
+        "price": 19.99
+      },
+      "latency_ms": 736.07
+    },
+    {
+      "api_id": 6,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "name": "Morty Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 133.17
+    },
+    {
+      "api_id": 7,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "user_id": 1,
+        "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut"
+      },
+      "latency_ms": 1730.18
+    },
+    {
+      "api_id": 8,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/3?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "title": "Powder Canister",
+        "category": "beauty",
+        "price": 14.99
+      },
+      "latency_ms": 433.03
+    },
+    {
+      "api_id": 9,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "name": "Summer Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 556.02
+    },
+    {
+      "api_id": 10,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "user_id": 1,
+        "title": "eum et est occaecati"
+      },
+      "latency_ms": 95.75
+    },
+    {
+      "api_id": 11,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/4?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "title": "Red Lipstick",
+        "category": "beauty",
+        "price": 12.99
+      },
+      "latency_ms": 761.23
+    },
+    {
+      "api_id": 12,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "name": "Beth Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 579.27
+    },
+    {
+      "api_id": 13,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "user_id": 1,
+        "title": "nesciunt quas odio"
+      },
+      "latency_ms": 524.04
+    },
+    {
+      "api_id": 14,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/5?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "title": "Red Nail Polish",
+        "category": "beauty",
+        "price": 8.99
+      },
+      "latency_ms": 958.61
+    },
+    {
+      "api_id": 15,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "name": "Jerry Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 545.82
+    },
+    {
+      "api_id": 16,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "user_id": 1,
+        "title": "dolorem eum magni eos aperiam quia"
+      },
+      "latency_ms": 805.12
+    },
+    {
+      "api_id": 17,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/6?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "title": "Calvin Klein CK One",
+        "category": "fragrances",
+        "price": 49.99
+      },
+      "latency_ms": 1586.0
+    },
+    {
+      "api_id": 18,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "name": "Abadango Cluster Princess",
+        "status": "Alive",
+        "species": "Alien"
+      },
+      "latency_ms": 1182.73
+    },
+    {
+      "api_id": 19,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "user_id": 1,
+        "title": "magnam facilis autem"
+      },
+      "latency_ms": 605.7
+    },
+    {
+      "api_id": 20,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/7?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "title": "Chanel Coco Noir Eau De",
+        "category": "fragrances",
+        "price": 129.99
+      },
+      "latency_ms": 2141.65
+    },
+    {
+      "api_id": 21,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "name": "Abradolf Lincler",
+        "status": "unknown",
+        "species": "Human"
+      },
+      "latency_ms": 502.82
+    },
+    {
+      "api_id": 22,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "user_id": 1,
+        "title": "dolorem dolore est ipsam"
+      },
+      "latency_ms": 88.86
+    },
+    {
+      "api_id": 23,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/8?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "title": "Dior J'adore",
+        "category": "fragrances",
+        "price": 89.99
+      },
+      "latency_ms": 375.57
+    },
+    {
+      "api_id": 24,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "name": "Adjudicator Rick",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 767.76
+    },
+    {
+      "api_id": 25,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "user_id": 1,
+        "title": "nesciunt iure omnis dolorem tempora et accusantium"
+      },
+      "latency_ms": 617.88
+    },
+    {
+      "api_id": 26,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/9?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "title": "Dolce Shine Eau de",
+        "category": "fragrances",
+        "price": 69.99
+      },
+      "latency_ms": 387.73
+    },
+    {
+      "api_id": 27,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "name": "Agency Director",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 610.09
+    },
+    {
+      "api_id": 28,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "user_id": 1,
+        "title": "optio molestias id quia eum"
+      },
+      "latency_ms": 195.89
+    },
+    {
+      "api_id": 29,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/10?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "title": "Gucci Bloom Eau de",
+        "category": "fragrances",
+        "price": 79.99
+      },
+      "latency_ms": 430.39
+    },
+    {
+      "api_id": 30,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "name": "Alan Rails",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 603.42
+    },
+    {
+      "api_id": 31,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "user_id": 2,
+        "title": "et ea vero quia laudantium autem"
+      },
+      "latency_ms": 1632.93
+    },
+    {
+      "api_id": 32,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/11?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "title": "Annibale Colombo Bed",
+        "category": "furniture",
+        "price": 1899.99
+      },
+      "latency_ms": 381.39
+    },
+    {
+      "api_id": 33,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "name": "Albert Einstein",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 562.77
+    },
+    {
+      "api_id": 34,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "user_id": 2,
+        "title": "in quibusdam tempore odit est dolorem"
+      },
+      "latency_ms": 1581.9
+    },
+    {
+      "api_id": 35,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/12?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "title": "Annibale Colombo Sofa",
+        "category": "furniture",
+        "price": 2499.99
+      },
+      "latency_ms": 806.45
+    },
+    {
+      "api_id": 36,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "name": "Alexander",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 616.58
+    },
+    {
+      "api_id": 37,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "user_id": 2,
+        "title": "dolorum ut in voluptas mollitia et saepe quo animi"
+      },
+      "latency_ms": 533.0
+    },
+    {
+      "api_id": 38,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/13?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "title": "Bedside Table African Cherry",
+        "category": "furniture",
+        "price": 299.99
+      },
+      "latency_ms": 759.65
+    },
+    {
+      "api_id": 39,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "name": "Alien Googah",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 586.06
+    },
+    {
+      "api_id": 40,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "user_id": 2,
+        "title": "voluptatem eligendi optio"
+      },
+      "latency_ms": 621.93
+    },
+    {
+      "api_id": 41,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/14?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "title": "Knoll Saarinen Executive Conference Chair",
+        "category": "furniture",
+        "price": 499.99
+      },
+      "latency_ms": 439.07
+    },
+    {
+      "api_id": 42,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "name": "Alien Morty",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 777.88
+    },
+    {
+      "api_id": 43,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "user_id": 2,
+        "title": "eveniet quod temporibus"
+      },
+      "latency_ms": 503.26
+    },
+    {
+      "api_id": 44,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/15?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "category": "furniture",
+        "price": 799.99
+      },
+      "latency_ms": 1931.77
+    },
+    {
+      "api_id": 45,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "name": "Alien Rick",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 1795.66
+    },
+    {
+      "api_id": 46,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "user_id": 2,
+        "title": "sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio"
+      },
+      "latency_ms": 802.71
+    },
+    {
+      "api_id": 47,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/16?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "title": "Apple",
+        "category": "groceries",
+        "price": 1.99
+      },
+      "latency_ms": 651.23
+    },
+    {
+      "api_id": 48,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "name": "Amish Cyborg",
+        "status": "Dead",
+        "species": "Alien"
+      },
+      "latency_ms": 637.6
+    },
+    {
+      "api_id": 49,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/17",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "user_id": 2,
+        "title": "fugit voluptas sed molestias voluptatem provident"
+      },
+      "latency_ms": 99.18
+    },
+    {
+      "api_id": 50,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/17?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "title": "Beef Steak",
+        "category": "groceries",
+        "price": 12.99
+      },
+      "latency_ms": 773.23
+    }
+  ],
+  "sequential_results": [
+    {
+      "api_id": 1,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"
+      },
+      "latency_ms": 754.52
+    },
+    {
+      "api_id": 2,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/1?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "category": "beauty",
+        "price": 9.99
+      },
+      "latency_ms": 748.34
+    },
+    {
+      "api_id": 3,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "name": "Rick Sanchez",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 32.64
+    },
+    {
+      "api_id": 4,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "user_id": 1,
+        "title": "qui est esse"
+      },
+      "latency_ms": 54.33
+    },
+    {
+      "api_id": 5,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/2?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "category": "beauty",
+        "price": 19.99
+      },
+      "latency_ms": 315.58
+    },
+    {
+      "api_id": 6,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "name": "Morty Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 487.88
+    },
+    {
+      "api_id": 7,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "user_id": 1,
+        "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut"
+      },
+      "latency_ms": 589.12
+    },
+    {
+      "api_id": 8,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/3?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "title": "Powder Canister",
+        "category": "beauty",
+        "price": 14.99
+      },
+      "latency_ms": 667.41
+    },
+    {
+      "api_id": 9,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "name": "Summer Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 46.51
+    },
+    {
+      "api_id": 10,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "user_id": 1,
+        "title": "eum et est occaecati"
+      },
+      "latency_ms": 618.93
+    },
+    {
+      "api_id": 11,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/4?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "title": "Red Lipstick",
+        "category": "beauty",
+        "price": 12.99
+      },
+      "latency_ms": 1336.05
+    },
+    {
+      "api_id": 12,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "name": "Beth Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 590.44
+    },
+    {
+      "api_id": 13,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "user_id": 1,
+        "title": "nesciunt quas odio"
+      },
+      "latency_ms": 519.09
+    },
+    {
+      "api_id": 14,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/5?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "title": "Red Nail Polish",
+        "category": "beauty",
+        "price": 8.99
+      },
+      "latency_ms": 679.99
+    },
+    {
+      "api_id": 15,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "name": "Jerry Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 263.42
+    },
+    {
+      "api_id": 16,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "user_id": 1,
+        "title": "dolorem eum magni eos aperiam quia"
+      },
+      "latency_ms": 578.18
+    },
+    {
+      "api_id": 17,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/6?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "title": "Calvin Klein CK One",
+        "category": "fragrances",
+        "price": 49.99
+      },
+      "latency_ms": 705.51
+    },
+    {
+      "api_id": 18,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "name": "Abadango Cluster Princess",
+        "status": "Alive",
+        "species": "Alien"
+      },
+      "latency_ms": 541.32
+    },
+    {
+      "api_id": 19,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "user_id": 1,
+        "title": "magnam facilis autem"
+      },
+      "latency_ms": 48.3
+    },
+    {
+      "api_id": 20,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/7?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "title": "Chanel Coco Noir Eau De",
+        "category": "fragrances",
+        "price": 129.99
+      },
+      "latency_ms": 1335.51
+    },
+    {
+      "api_id": 21,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "name": "Abradolf Lincler",
+        "status": "unknown",
+        "species": "Human"
+      },
+      "latency_ms": 518.86
+    },
+    {
+      "api_id": 22,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "user_id": 1,
+        "title": "dolorem dolore est ipsam"
+      },
+      "latency_ms": 108.97
+    },
+    {
+      "api_id": 23,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/8?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "title": "Dior J'adore",
+        "category": "fragrances",
+        "price": 89.99
+      },
+      "latency_ms": 685.48
+    },
+    {
+      "api_id": 24,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "name": "Adjudicator Rick",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 272.85
+    },
+    {
+      "api_id": 25,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "user_id": 1,
+        "title": "nesciunt iure omnis dolorem tempora et accusantium"
+      },
+      "latency_ms": 674.33
+    },
+    {
+      "api_id": 26,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/9?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "title": "Dolce Shine Eau de",
+        "category": "fragrances",
+        "price": 69.99
+      },
+      "latency_ms": 684.99
+    },
+    {
+      "api_id": 27,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "name": "Agency Director",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 580.93
+    },
+    {
+      "api_id": 28,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "user_id": 1,
+        "title": "optio molestias id quia eum"
+      },
+      "latency_ms": 694.83
+    },
+    {
+      "api_id": 29,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/10?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "title": "Gucci Bloom Eau de",
+        "category": "fragrances",
+        "price": 79.99
+      },
+      "latency_ms": 742.83
+    },
+    {
+      "api_id": 30,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "name": "Alan Rails",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 702.1
+    },
+    {
+      "api_id": 31,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "user_id": 2,
+        "title": "et ea vero quia laudantium autem"
+      },
+      "latency_ms": 639.36
+    },
+    {
+      "api_id": 32,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/11?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "title": "Annibale Colombo Bed",
+        "category": "furniture",
+        "price": 1899.99
+      },
+      "latency_ms": 637.68
+    },
+    {
+      "api_id": 33,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "name": "Albert Einstein",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 722.76
+    },
+    {
+      "api_id": 34,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "user_id": 2,
+        "title": "in quibusdam tempore odit est dolorem"
+      },
+      "latency_ms": 766.69
+    },
+    {
+      "api_id": 35,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/12?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "title": "Annibale Colombo Sofa",
+        "category": "furniture",
+        "price": 2499.99
+      },
+      "latency_ms": 1342.84
+    },
+    {
+      "api_id": 36,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "name": "Alexander",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 478.93
+    },
+    {
+      "api_id": 37,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "user_id": 2,
+        "title": "dolorum ut in voluptas mollitia et saepe quo animi"
+      },
+      "latency_ms": 750.46
+    },
+    {
+      "api_id": 38,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/13?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "title": "Bedside Table African Cherry",
+        "category": "furniture",
+        "price": 299.99
+      },
+      "latency_ms": 723.79
+    },
+    {
+      "api_id": 39,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "name": "Alien Googah",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 51.6
+    },
+    {
+      "api_id": 40,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "user_id": 2,
+        "title": "voluptatem eligendi optio"
+      },
+      "latency_ms": 3102.11
+    },
+    {
+      "api_id": 41,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/14?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "title": "Knoll Saarinen Executive Conference Chair",
+        "category": "furniture",
+        "price": 499.99
+      },
+      "latency_ms": 657.2
+    },
+    {
+      "api_id": 42,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "name": "Alien Morty",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 202.0
+    },
+    {
+      "api_id": 43,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "user_id": 2,
+        "title": "eveniet quod temporibus"
+      },
+      "latency_ms": 3144.52
+    },
+    {
+      "api_id": 44,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/15?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "category": "furniture",
+        "price": 799.99
+      },
+      "latency_ms": 686.33
+    },
+    {
+      "api_id": 45,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "name": "Alien Rick",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 228.07
+    },
+    {
+      "api_id": 46,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "user_id": 2,
+        "title": "sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio"
+      },
+      "latency_ms": 540.42
+    },
+    {
+      "api_id": 47,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/16?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "title": "Apple",
+        "category": "groceries",
+        "price": 1.99
+      },
+      "latency_ms": 299.86
+    },
+    {
+      "api_id": 48,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "name": "Amish Cyborg",
+        "status": "Dead",
+        "species": "Alien"
+      },
+      "latency_ms": 53.85
+    },
+    {
+      "api_id": 49,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/17",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "user_id": 2,
+        "title": "fugit voluptas sed molestias voluptatem provident"
+      },
+      "latency_ms": 735.65
+    },
+    {
+      "api_id": 50,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/17?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "title": "Beef Steak",
+        "category": "groceries",
+        "price": 12.99
+      },
+      "latency_ms": 313.79
+    }
+  ],
+  "threadpool_results": [
+    {
+      "api_id": 1,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"
+      },
+      "latency_ms": 1626.68
+    },
+    {
+      "api_id": 2,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/1?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "category": "beauty",
+        "price": 9.99
+      },
+      "latency_ms": 1318.99
+    },
+    {
+      "api_id": 3,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/1",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 1,
+        "name": "Rick Sanchez",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 496.62
+    },
+    {
+      "api_id": 4,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "user_id": 1,
+        "title": "qui est esse"
+      },
+      "latency_ms": 505.3
+    },
+    {
+      "api_id": 5,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/2?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "category": "beauty",
+        "price": 19.99
+      },
+      "latency_ms": 626.96
+    },
+    {
+      "api_id": 6,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/2",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 2,
+        "name": "Morty Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 547.57
+    },
+    {
+      "api_id": 7,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "user_id": 1,
+        "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut"
+      },
+      "latency_ms": 79.31
+    },
+    {
+      "api_id": 8,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/3?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "title": "Powder Canister",
+        "category": "beauty",
+        "price": 14.99
+      },
+      "latency_ms": 305.15
+    },
+    {
+      "api_id": 9,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/3",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 3,
+        "name": "Summer Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 1336.36
+    },
+    {
+      "api_id": 10,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "user_id": 1,
+        "title": "eum et est occaecati"
+      },
+      "latency_ms": 505.13
+    },
+    {
+      "api_id": 11,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/4?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "title": "Red Lipstick",
+        "category": "beauty",
+        "price": 12.99
+      },
+      "latency_ms": 707.76
+    },
+    {
+      "api_id": 12,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/4",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 4,
+        "name": "Beth Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 529.93
+    },
+    {
+      "api_id": 13,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "user_id": 1,
+        "title": "nesciunt quas odio"
+      },
+      "latency_ms": 500.2
+    },
+    {
+      "api_id": 14,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/5?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "title": "Red Nail Polish",
+        "category": "beauty",
+        "price": 8.99
+      },
+      "latency_ms": 373.74
+    },
+    {
+      "api_id": 15,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/5",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 5,
+        "name": "Jerry Smith",
+        "status": "Alive",
+        "species": "Human"
+      },
+      "latency_ms": 56.02
+    },
+    {
+      "api_id": 16,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "user_id": 1,
+        "title": "dolorem eum magni eos aperiam quia"
+      },
+      "latency_ms": 533.34
+    },
+    {
+      "api_id": 17,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/6?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "title": "Calvin Klein CK One",
+        "category": "fragrances",
+        "price": 49.99
+      },
+      "latency_ms": 327.31
+    },
+    {
+      "api_id": 18,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/6",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 6,
+        "name": "Abadango Cluster Princess",
+        "status": "Alive",
+        "species": "Alien"
+      },
+      "latency_ms": 50.26
+    },
+    {
+      "api_id": 19,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "user_id": 1,
+        "title": "magnam facilis autem"
+      },
+      "latency_ms": 1109.91
+    },
+    {
+      "api_id": 20,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/7?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "title": "Chanel Coco Noir Eau De",
+        "category": "fragrances",
+        "price": 129.99
+      },
+      "latency_ms": 320.62
+    },
+    {
+      "api_id": 21,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/7",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 7,
+        "name": "Abradolf Lincler",
+        "status": "unknown",
+        "species": "Human"
+      },
+      "latency_ms": 489.01
+    },
+    {
+      "api_id": 22,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "user_id": 1,
+        "title": "dolorem dolore est ipsam"
+      },
+      "latency_ms": 31.99
+    },
+    {
+      "api_id": 23,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/8?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "title": "Dior J'adore",
+        "category": "fragrances",
+        "price": 89.99
+      },
+      "latency_ms": 1376.54
+    },
+    {
+      "api_id": 24,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/8",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 8,
+        "name": "Adjudicator Rick",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 203.9
+    },
+    {
+      "api_id": 25,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "user_id": 1,
+        "title": "nesciunt iure omnis dolorem tempora et accusantium"
+      },
+      "latency_ms": 1167.89
+    },
+    {
+      "api_id": 26,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/9?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "title": "Dolce Shine Eau de",
+        "category": "fragrances",
+        "price": 69.99
+      },
+      "latency_ms": 674.57
+    },
+    {
+      "api_id": 27,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/9",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 9,
+        "name": "Agency Director",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 216.25
+    },
+    {
+      "api_id": 28,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "user_id": 1,
+        "title": "optio molestias id quia eum"
+      },
+      "latency_ms": 509.16
+    },
+    {
+      "api_id": 29,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/10?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "title": "Gucci Bloom Eau de",
+        "category": "fragrances",
+        "price": 79.99
+      },
+      "latency_ms": 312.99
+    },
+    {
+      "api_id": 30,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/10",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 10,
+        "name": "Alan Rails",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 504.43
+    },
+    {
+      "api_id": 31,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "user_id": 2,
+        "title": "et ea vero quia laudantium autem"
+      },
+      "latency_ms": 1706.81
+    },
+    {
+      "api_id": 32,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/11?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "title": "Annibale Colombo Bed",
+        "category": "furniture",
+        "price": 1899.99
+      },
+      "latency_ms": 681.15
+    },
+    {
+      "api_id": 33,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/11",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 11,
+        "name": "Albert Einstein",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 528.18
+    },
+    {
+      "api_id": 34,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "user_id": 2,
+        "title": "in quibusdam tempore odit est dolorem"
+      },
+      "latency_ms": 494.73
+    },
+    {
+      "api_id": 35,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/12?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "title": "Annibale Colombo Sofa",
+        "category": "furniture",
+        "price": 2499.99
+      },
+      "latency_ms": 314.51
+    },
+    {
+      "api_id": 36,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/12",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 12,
+        "name": "Alexander",
+        "status": "Dead",
+        "species": "Human"
+      },
+      "latency_ms": 523.29
+    },
+    {
+      "api_id": 37,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "user_id": 2,
+        "title": "dolorum ut in voluptas mollitia et saepe quo animi"
+      },
+      "latency_ms": 1160.9
+    },
+    {
+      "api_id": 38,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/13?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "title": "Bedside Table African Cherry",
+        "category": "furniture",
+        "price": 299.99
+      },
+      "latency_ms": 914.26
+    },
+    {
+      "api_id": 39,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/13",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 13,
+        "name": "Alien Googah",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 542.11
+    },
+    {
+      "api_id": 40,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "user_id": 2,
+        "title": "voluptatem eligendi optio"
+      },
+      "latency_ms": 56.78
+    },
+    {
+      "api_id": 41,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/14?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "title": "Knoll Saarinen Executive Conference Chair",
+        "category": "furniture",
+        "price": 499.99
+      },
+      "latency_ms": 316.39
+    },
+    {
+      "api_id": 42,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/14",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 14,
+        "name": "Alien Morty",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 1176.91
+    },
+    {
+      "api_id": 43,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "user_id": 2,
+        "title": "eveniet quod temporibus"
+      },
+      "latency_ms": 531.06
+    },
+    {
+      "api_id": 44,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/15?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "category": "furniture",
+        "price": 799.99
+      },
+      "latency_ms": 674.36
+    },
+    {
+      "api_id": 45,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/15",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 15,
+        "name": "Alien Rick",
+        "status": "unknown",
+        "species": "Alien"
+      },
+      "latency_ms": 32.56
+    },
+    {
+      "api_id": 46,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "user_id": 2,
+        "title": "sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio"
+      },
+      "latency_ms": 29.4
+    },
+    {
+      "api_id": 47,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/16?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "title": "Apple",
+        "category": "groceries",
+        "price": 1.99
+      },
+      "latency_ms": 308.64
+    },
+    {
+      "api_id": 48,
+      "source": "rickandmorty",
+      "url": "https://rickandmortyapi.com/api/character/16",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 16,
+        "name": "Amish Cyborg",
+        "status": "Dead",
+        "species": "Alien"
+      },
+      "latency_ms": 535.37
+    },
+    {
+      "api_id": 49,
+      "source": "jsonplaceholder",
+      "url": "https://jsonplaceholder.typicode.com/posts/17",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "user_id": 2,
+        "title": "fugit voluptas sed molestias voluptatem provident"
+      },
+      "latency_ms": 490.94
+    },
+    {
+      "api_id": 50,
+      "source": "dummyjson",
+      "url": "https://dummyjson.com/products/17?select=id,title,category,price",
+      "status": "success",
+      "status_code": 200,
+      "data": {
+        "id": 17,
+        "title": "Beef Steak",
+        "category": "groceries",
+        "price": 12.99
+      },
+      "latency_ms": 1294.16
+    }
+  ]
+}
